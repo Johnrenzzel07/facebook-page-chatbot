@@ -13,9 +13,9 @@ const config = {
   PAGE_ACCESS_TOKEN: process.env.PAGE_ACCESS_TOKEN,
   VERIFY_TOKEN: process.env.VERIFY_TOKEN,
 
-  // Groq LLaMA
+  // Groq API
   GROQ_API_KEY: process.env.GROQ_API_KEY,
-  GROQ_MODEL: process.env.GROQ_MODEL || "llama-3.1-8b-instant",
+  GROQ_MODEL: process.env.GROQ_MODEL || "openai/gpt-oss-120b",
 
   // MongoDB
   MONGODB_URI: process.env.MONGODB_URI || "mongodb://localhost:27017/facebook-chatbot",

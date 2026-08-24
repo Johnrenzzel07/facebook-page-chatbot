@@ -5,7 +5,8 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-    "dev": "nodemon src/server.js"
+    "dev": "nodemon src/server.js",
+    "get-page-token": "node scripts/get-permanent-page-token.js"
   },
   "keywords": ["facebook", "messenger", "chatbot", "groq", "llama3", "ai"],
   "author": "",

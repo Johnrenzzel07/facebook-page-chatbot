@@ -103,7 +103,7 @@ async function getAIResponse(senderId, userMessage) {
         messages,
         model: config.GROQ_MODEL,
         temperature: 0.7,      // Balanced creativity
-        max_tokens: 500,        // Keep responses concise
+        max_tokens: 800,        // Enough room for styled responses
         top_p: 0.9,
         stream: false,
       });
